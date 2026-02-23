@@ -1,0 +1,19 @@
+.metals
+.vscode
+.bloop
+
+# Maven / build
+target/
+*.class
+*.log
+*.jar
+
+# IDEs
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# If you download tooling locally during setup, don't commit it
+tools/
